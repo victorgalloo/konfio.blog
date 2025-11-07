@@ -26,6 +26,15 @@ const navItems: NavItem[] = [
     href: '/credito/simulador/',
   },
   {
+    label: 'Secciones',
+    children: [
+      { label: 'Mayoristas', href: '/#mayoreo' },
+      { label: 'Cómo funciona', href: '/#como-funciona' },
+      { label: 'Soluciones', href: '/#soluciones' },
+      { label: 'Blog en portada', href: '/#blog' },
+    ],
+  },
+  {
     label: 'Industrias',
     children: [
       { label: 'Construcción', href: '/industrias/construccion/' },
@@ -86,7 +95,7 @@ export default function Navigation() {
                   <Link
                     key={item.label}
                     {...linkProps}
-                    className="text-sm font-medium text-slate-700 transition-colors hover:text-blue-600"
+                    className="text-sm font-medium text-slate-700 transition-colors hover:text-blue-600 hover:underline underline-offset-4 decoration-2 decoration-blue-600/50"
                   >
                     {item.label}
                   </Link>
@@ -115,7 +124,7 @@ export default function Navigation() {
                   </button>
 
                   {openDropdown === item.label && item.children && (
-                    <div className="absolute left-0 mt-3 min-w-[220px] rounded-2xl border border-slate-100 bg-white p-4 shadow-xl">
+                    <div className="absolute left-0 mt-3 min-w-[220px] rounded-2xl border border-slate-100 bg-white p-4 shadow-xl origin-top-left motion-safe:animate-scale-in">
                       <ul className="space-y-3 text-sm text-slate-600">
                         {item.children.map((child) => (
                           <li key={child.label}>
@@ -182,7 +191,7 @@ export default function Navigation() {
       </div>
 
       {isMenuOpen && (
-        <div className="md:hidden border-t border-slate-100 bg-white">
+        <div className="md:hidden border-t border-slate-100 bg-white motion-safe:animate-fade-in-up">
           <div className="space-y-2 px-4 py-4">
             {navItems.map((item) => {
               const hasChildren = Boolean(item.children)

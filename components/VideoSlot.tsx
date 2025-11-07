@@ -3,11 +3,12 @@ import YouTubeEmbed from '@/components/YouTubeEmbed'
 type VideoSlotProps = {
   title?: string
   videoId?: string
+  id?: string
 }
 
-export default function VideoSlot({ title = 'Espacio para video', videoId }: VideoSlotProps) {
+export default function VideoSlot({ title = 'Espacio para video', videoId, id }: VideoSlotProps) {
   return (
-    <section className="bg-white py-10">
+    <section id={id} className="bg-white py-10 scroll-mt-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {title ? (
           <h2 className="mb-4 text-lg font-semibold tracking-tight text-slate-900">{title}</h2>
@@ -31,5 +32,7 @@ export default function VideoSlot({ title = 'Espacio para video', videoId }: Vid
     </section>
   )
 }
+
+
 
 
