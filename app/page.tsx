@@ -5,6 +5,10 @@ import BlogPostCard from '@/components/BlogPostCard'
 import { getAllPosts } from '@/lib/blog'
 import VideoSlot from '@/components/VideoSlot'
 import YouTubeEmbed from '@/components/YouTubeEmbed'
+import { CreditoHero } from '@/app/credito copy/components/CreditoHero'
+import { CreditoHighlights } from '@/app/credito copy/components/CreditoHighlights'
+import { CreditoSimulator } from '@/app/credito copy/components/CreditoSimulator'
+
 
 const solutions = [
   {
@@ -42,17 +46,18 @@ const highlights = [
 export default async function HomePage() {
   const posts = await getAllPosts({ page: 1, perPage: 12 })
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50">
+    <div className="flex min-h-screen flex-col bg-white font-sans text-slate-900 text-center">
       <FloatingHelpCTA />
       <main className="flex-grow">
-        
-
+        <CreditoHero />
+        <CreditoHighlights />
+        <CreditoSimulator />
         {/* Sección de "Videos destacados" removida por solicitud */}
 
         {/* Konfío para Mayoristas - seccion completa de la página de industria */}
         <section id="mayoreo" className="relative bg-white scroll-mt-20">
           <div className="pointer-events-none absolute inset-x-0 top-[-140px] -z-10 h-[360px] bg-gradient-to-r from-blue-200/40 via-transparent to-transparent blur-3xl" />
-          <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
             <div className="grid items-start gap-10 lg:grid-cols-2">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.35em] text-blue-600">KONFÍO</p>
@@ -114,8 +119,8 @@ export default async function HomePage() {
                     <figcaption className="space-y-2">
                       <blockquote className="text-slate-700">
                         <p>
-                          "Estaba en un punto en que no sabía si iba a poder operar o no, pero subí mi información y ese día me
-                          depositaron y no sabes el aire que me dio ese financiamiento"
+                          &ldquo;Estaba en un punto en que no sabía si iba a poder operar o no, pero subí mi información y ese día me
+                          depositaron y no sabes el aire que me dio ese financiamiento&rdquo;
                         </p>
                       </blockquote>
                       <p className="text-sm font-semibold text-slate-900">CARLOS PACHECO, MERQ</p>
@@ -192,7 +197,7 @@ export default async function HomePage() {
 
         {/* Hero general movido debajo del nuevo hero de Mayoreo */}
         <section className="bg-white text-slate-900">
-          <div className="mx-auto flex max-w-6xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8 lg:flex-row lg:items-center">
+          <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8 lg:flex-row lg:items-center">
             <div className="lg:w-3/5">
               <span className="rounded-full bg-blue-50 px-4 py-1 text-sm font-medium tracking-wide uppercase text-blue-700">
                 Crédito, tarjetas y terminales para PyMEs mexicanas
@@ -273,7 +278,9 @@ export default async function HomePage() {
 
         <VideoSlot id="historias" title="Historia de clientes" videoId="enp74rdvPuk" />
 
-        <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+        
+
+        <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid gap-6 rounded-3xl bg-white p-8 shadow-sm ring-1 ring-slate-100 motion-safe:animate-fade-in-up">
             <div className="grid gap-6 lg:grid-cols-3">
               {highlights.map((highlight) => (
@@ -291,7 +298,7 @@ export default async function HomePage() {
         </section>
 
         <section id="soluciones" className="bg-white py-16 scroll-mt-20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
               <div>
                 <h2 className="text-3xl font-semibold tracking-tight text-slate-950">Soluciones que se adaptan a tu etapa</h2>
@@ -383,36 +390,36 @@ export default async function HomePage() {
 
         {/* Sección de más vistos removida por solicitud */}
 
-        <section className="bg-slate-900 py-16 text-white">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <section className="bg-white py-16 text-slate-900">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid gap-10 md:grid-cols-2 md:items-center">
               <div>
                 <h2 className="text-3xl font-semibold tracking-tight">Potencia el flujo de efectivo de tu negocio</h2>
-                <p className="mt-4 text-base text-slate-200">
+                <p className="mt-4 text-base text-slate-600">
                   Consolida información financiera, controla gastos y accede a capital cuando lo necesites. Con Konfío tienes una
                   plataforma pensada para la realidad de los negocios mexicanos.
                 </p>
               </div>
               <div className="grid gap-4 sm:grid-cols-2">
-                <div className="rounded-3xl bg-white/10 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-white/15">
-                  <p className="text-sm uppercase tracking-wide text-blue-200">Gestión</p>
+                <div className="rounded-3xl bg-slate-50 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-slate-100">
+                  <p className="text-sm uppercase tracking-wide text-blue-700">Gestión</p>
                   <p className="mt-3 text-lg font-semibold">Controla tus gastos</p>
-                  <p className="mt-2 text-sm text-slate-100">Configura límites, categorías y reportes para cada área.</p>
+                  <p className="mt-2 text-sm text-slate-600">Configura límites, categorías y reportes para cada área.</p>
                 </div>
-                <div className="rounded-3xl bg-white/10 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-white/15">
-                  <p className="text-sm uppercase tracking-wide text-blue-200">Cobranza</p>
+                <div className="rounded-3xl bg-slate-50 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-slate-100">
+                  <p className="text-sm uppercase tracking-wide text-blue-700">Cobranza</p>
                   <p className="mt-3 text-lg font-semibold">Acepta pagos al instante</p>
-                  <p className="mt-2 text-sm text-slate-100">Con terminales inteligentes y conciliación automática.</p>
+                  <p className="mt-2 text-sm text-slate-600">Con terminales inteligentes y conciliación automática.</p>
                 </div>
-                <div className="rounded-3xl bg-white/10 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-white/15">
-                  <p className="text-sm uppercase tracking-wide text-blue-200">Capital</p>
+                <div className="rounded-3xl bg-slate-50 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-slate-100">
+                  <p className="text-sm uppercase tracking-wide text-blue-700">Capital</p>
                   <p className="mt-3 text-lg font-semibold">Financiamiento flexible</p>
-                  <p className="mt-2 text-sm text-slate-100">Solicita crédito según tus proyectos y flujo de ventas.</p>
+                  <p className="mt-2 text-sm text-slate-600">Solicita crédito según tus proyectos y flujo de ventas.</p>
                 </div>
-                <div className="rounded-3xl bg-white/10 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-white/15">
-                  <p className="text-sm uppercase tracking-wide text-blue-200">Soporte</p>
+                <div className="rounded-3xl bg-slate-50 p-5 transition-transform duration-300 hover:-translate-y-0.5 hover:bg-slate-100">
+                  <p className="text-sm uppercase tracking-wide text-blue-700">Soporte</p>
                   <p className="mt-3 text-lg font-semibold">Acompañamiento experto</p>
-                  <p className="mt-2 text-sm text-slate-100">Recibe asesoría personalizada para aprovechar cada producto.</p>
+                  <p className="mt-2 text-sm text-slate-600">Recibe asesoría personalizada para aprovechar cada producto.</p>
                 </div>
               </div>
             </div>

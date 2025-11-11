@@ -37,3 +37,8 @@ export function KonfioWordmark(props: SVGProps<SVGSVGElement>) {
 export default KonfioWordmark
 
 
+
+
+
+
+

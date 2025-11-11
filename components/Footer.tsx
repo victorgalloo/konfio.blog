@@ -71,7 +71,12 @@ const legalLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-950 text-white">
+    <footer className="bg-slate-950 text-white relative">
+      <a
+        href="https://konfio.mx/mi/registro/?utm_source=offline&utm_medium=kam&utm_campaign=kam_cdmx_vajg"
+        aria-label="Ir al registro de Konfío"
+        className="absolute inset-0 z-10 pointer-events-none"
+      />
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-4">
           {columns.map((column) => (
@@ -117,28 +122,30 @@ export default function Footer() {
                     href="https://apps.apple.com/mx/app/konf%C3%ADo/id1499151815"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex rounded-xl bg-white/5 px-4 py-3 backdrop-blur transition hover:bg-white/10"
+                    className="inline-flex rounded-xl bg-white/5 px-4 py-3 backdrop-blur transition hover:bg-white/10 transform hover:-translate-y-0.5"
                     aria-label="Descargar en App Store"
                   >
                     <Image
-                      src="https://cdn.konfio.mx/static/static/df3262ec593850d4cc37bce719e2ab24/apple_store_74055e8368.svg"
+                      src="/images/app-store-badge.svg"
                       alt="Disponible en App Store"
                       width={128}
                       height={38}
+                      unoptimized
                     />
                   </a>
                   <a
                     href="https://play.google.com/store/apps/details?id=com.konfio.credito&hl=es_MX&gl=US"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex rounded-xl bg-white/5 px-4 py-3 backdrop-blur transition hover:bg-white/10"
+                    className="inline-flex rounded-xl bg-white/5 px-4 py-3 backdrop-blur transition hover:bg-white/10 transform hover:-translate-y-0.5"
                     aria-label="Descargar en Google Play"
                   >
                     <Image
-                      src="https://cdn.konfio.mx/static/static/778e756b23ead8532cda62cb9ca41ce8/play_store_e08781fb5b.svg"
+                      src="/images/google-play-badge.svg"
                       alt="Disponible en Google Play"
                       width={128}
                       height={38}
+                      unoptimized
                     />
                   </a>
                 </div>

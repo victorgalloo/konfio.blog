@@ -4,7 +4,7 @@ import type { SVGProps } from 'react'
 export default function FloatingHelpCTA() {
   return (
     <Link
-      href="http://api.whatsapp.com/send?phone=524779083304"
+      href="https://api.whatsapp.com/send?phone=524779083304"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed left-[-3rem] top-72 z-40 hidden -rotate-90 rounded-b-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:bg-blue-700 sm:flex"

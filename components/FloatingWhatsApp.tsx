@@ -15,7 +15,7 @@ export default function FloatingWhatsApp({
 
   // Formatea el número para WhatsApp (debe estar sin + y espacios)
   const formattedNumber = phoneNumber.replace(/\D/g, '')
-  const whatsappUrl = `http://api.whatsapp.com/send?phone=${formattedNumber}&text=${encodeURIComponent(message)}`
+  const whatsappUrl = `https://api.whatsapp.com/send?phone=${formattedNumber}&text=${encodeURIComponent(message)}`
 
   return (
     <a

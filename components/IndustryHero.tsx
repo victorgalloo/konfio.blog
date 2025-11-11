@@ -44,7 +44,7 @@ export default function IndustryHero({
       <div className="absolute inset-x-0 top-[-180px] -z-10 h-[420px] bg-gradient-to-r from-blue-200/40 via-transparent to-transparent blur-3xl" />
 
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 pb-20 pt-16 sm:px-6 lg:flex-row lg:items-center lg:gap-16 lg:px-8 lg:pb-24 lg:pt-20">
-        <div className="flex-1 space-y-8 lg:max-w-md">
+        <div className="flex-1 space-y-8 lg:max-w-md motion-safe:animate-fade-in">
           <div className="space-y-4">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#4D7CEB]">{eyebrow}</p>
             <h1 className="text-4xl font-bold leading-tight text-slate-900 sm:text-[42px]">{headline}</h1>
@@ -70,8 +70,8 @@ export default function IndustryHero({
         </div>
 
         <div className="relative flex flex-1 justify-center lg:justify-end">
-          <div className="relative w-full max-w-[520px]">
-            <div className="relative overflow-hidden rounded-[2.5rem] bg-slate-100 shadow-[0_35px_120px_-45px_rgba(15,23,42,0.5)]">
+          <div className="relative w-full max-w-[520px] motion-safe:animate-float">
+            <div className="relative overflow-hidden rounded-[2.5rem] bg-slate-100 shadow-[0_35px_120px_-45px_rgba(15,23,42,0.5)] motion-safe:animate-fade-in-up">
               <Image
                 src={image.src}
                 alt={image.alt}
@@ -83,7 +83,7 @@ export default function IndustryHero({
             </div>
 
             {features.length > 0 ? (
-              <div className="absolute left-0 top-1/2 hidden -translate-y-1/2 flex-col gap-4 lg:flex">
+              <div className="absolute left-0 top-1/2 hidden -translate-y-1/2 flex-col gap-4 lg:flex motion-safe:animate-fade-in-up">
                 {features.map((feature) => (
                   <article
                     key={feature.label}

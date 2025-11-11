@@ -15,13 +15,13 @@ export interface IndustryResourcesProps {
 
 export default function IndustryResources({ title, subtitle, cta, posts }: IndustryResourcesProps) {
   return (
-    <section className="bg-black py-16">
+    <section className="bg-white py-16 motion-safe:animate-fade-in-up">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-10 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
           <div className="space-y-3">
-            <p className="text-xs font-semibold uppercase tracking-[0.35em] text-black">Recursos</p>
-            <h2 className="text-3xl font-bold text-black sm:text-4xl">{title}</h2>
-            {subtitle ? <p className="max-w-2xl text-base text-black">{subtitle}</p> : null}
+            <p className="text-xs font-semibold uppercase tracking-[0.35em] text-blue-600">Recursos</p>
+            <h2 className="text-3xl font-bold text-slate-900 sm:text-4xl">{title}</h2>
+            {subtitle ? <p className="max-w-2xl text-base text-slate-600">{subtitle}</p> : null}
           </div>
           {cta ? (
             cta.external ? (
@@ -29,14 +29,14 @@ export default function IndustryResources({ title, subtitle, cta, posts }: Indus
                 href={cta.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-black shadow-sm transition hover:bg-slate-100"
+                className="inline-flex items-center rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
               >
                 {cta.label}
               </a>
             ) : (
               <Link
                 href={cta.href}
-                className="inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-black shadow-sm transition hover:bg-slate-100"
+                className="inline-flex items-center rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
               >
                 {cta.label}
               </Link>
@@ -46,7 +46,7 @@ export default function IndustryResources({ title, subtitle, cta, posts }: Indus
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {posts.map((post) => (
-            <BlogPostCard key={post.title} post={post} />
+            <BlogPostCard key={post.slug} post={post} />
           ))}
         </div>
       </div>

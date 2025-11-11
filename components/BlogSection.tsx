@@ -2,12 +2,12 @@ import Link from 'next/link'
 import { getFeaturedPosts } from '@/lib/blog'
 import BlogPostCard from '@/components/BlogPostCard'
 
-export default function BlogSection() {
-  const posts = getFeaturedPosts()
+export default async function BlogSection() {
+  const posts = await getFeaturedPosts()
 
   return (
-    <section className="bg-white py-16">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <section className="bg-white py-16 motion-safe:animate-fade-in-up">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-blue-600">DEL BLOG</p>

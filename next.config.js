@@ -12,6 +12,16 @@ const nextConfig = {
         hostname: 'i.ytimg.com',
         pathname: '/vi/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'i.ytimg.com',
+        pathname: '/vi_webp/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'konfio.mx',
+        pathname: '/**',
+      },
     ],
     dangerouslyAllowSVG: true,
   },

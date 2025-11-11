@@ -13,48 +13,11 @@ type NavItem = {
 }
 
 const navItems: NavItem[] = [
-  {
-    label: 'Productos',
-    children: [
-      { label: 'Crédito Empresarial', href: '/credito/' },
-      { label: 'Tarjeta Empresarial', href: '/tarjetas/' },
-      { label: 'Terminales de Pago', href: '/pagos/terminales/' },
-    ],
-  },
-  {
-    label: 'Simulador de crédito',
-    href: '/credito/simulador/',
-  },
-  {
-    label: 'Secciones',
-    children: [
-      { label: 'Mayoristas', href: '/#mayoreo' },
-      { label: 'Cómo funciona', href: '/#como-funciona' },
-      { label: 'Soluciones', href: '/#soluciones' },
-      { label: 'Blog en portada', href: '/#blog' },
-    ],
-  },
-  {
-    label: 'Industrias',
-    children: [
-      { label: 'Construcción', href: '/industrias/construccion/' },
-      { label: 'Servicios profesionales', href: '/industrias/servicios-profesionales/' },
-      { label: 'Mayoristas', href: '/industrias/mayoreo/' },
-      { label: 'Ver todas las industrias', href: '/industrias/' },
-    ],
-  },
-  {
-    label: 'Blog',
-    href: '/blog',
-  },
-  {
-    label: 'Sobre Konfío',
-    children: [
-      { label: 'Conócenos', href: '/conocenos/que-es-konfio/' },
-      { label: 'Trabaja en Konfío', href: '/vacantes/' },
-      { label: 'Centro de ayuda', href: '/centro-de-ayuda/' },
-    ],
-  },
+  { label: 'Mayoristas', href: '/#mayoreo' },
+  { label: 'Cómo funciona', href: '/#como-funciona' },
+  { label: 'Historias', href: '/#historias' },
+  { label: 'Soluciones', href: '/#soluciones' },
+  { label: 'Blog', href: '/#blog' },
 ]
 
 export default function Navigation() {
@@ -147,7 +110,9 @@ export default function Navigation() {
 
           <div className="hidden md:flex items-center gap-4">
             <Link
-              href="/centro-de-ayuda/"
+              href="http://api.whatsapp.com/send?phone=524779083304"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-sm font-medium text-blue-600 transition-colors hover:text-blue-700"
             >
               Ayuda
@@ -251,7 +216,9 @@ export default function Navigation() {
 
             <div className="space-y-2 pt-2">
               <Link
-                href="/centro-de-ayuda/"
+                href="http://api.whatsapp.com/send?phone=524779083304"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
                 onClick={() => setIsMenuOpen(false)}
               >
